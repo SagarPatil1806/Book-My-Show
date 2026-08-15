@@ -13,7 +13,7 @@ import java.util.Optional;
 public interface ShowRepository extends JpaRepository<Show,Long>
 {
 
-    List<Show> findByMoiveId(Long movieId);
+    List<Show> findByMovieId(Long movieId);
 
     List<Show> findByScreenId(Long screenId);
 

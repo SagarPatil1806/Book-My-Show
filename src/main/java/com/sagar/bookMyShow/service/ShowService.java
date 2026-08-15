@@ -81,7 +81,7 @@ public class ShowService
     }
     public List<ShowDto> getShowByMovie(Long movieId)
     {
-        List<Show> shows=showRepository.findByMoiveId(movieId);
+        List<Show> shows=showRepository.findByMovieId(movieId);
         return shows.stream()
                 .map(show->{
                     List<ShowSeat> availableSeats=showSeatRepository.findByShowIdAndStatus(show.getId(), "AVAILABLE");
@@ -127,7 +127,7 @@ public class ShowService
 
         showDto.setMovie(new MovieDto(
                 show.getMovie().getId(),
-                show.getMovie().getTitel(),
+                show.getMovie().getTitle(),
                 show.getMovie().getDescription(),
                 show.getMovie().getLanguage(),
                 show.getMovie().getGenre(),
@@ -142,7 +142,7 @@ public class ShowService
                 show.getScreen().getTheater().getName(),
                 show.getScreen().getTheater().getAddress(),
                 show.getScreen().getTheater().getCity(),
-                show.getScreen().getTheater().getTotalScreen()
+                show.getScreen().getTheater().getTotalScreens()
         );
 
         showDto.setScreen(new ScreenDto(
