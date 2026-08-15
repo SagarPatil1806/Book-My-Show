@@ -11,7 +11,7 @@ import java.util.List;
 public interface TheaterRepository extends JpaRepository<Theater,Long>
 {
 
-    List<Theater> findByTheaterId(Long theaterId);
+    //List<Theater> findByTheaterId(Long id);
 
     List<Theater> findByCity(String city);
 

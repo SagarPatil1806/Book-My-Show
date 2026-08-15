@@ -26,7 +26,7 @@ public class Theater
 
     private String city;
 
-    private Integer totalScreen;
+    private Integer totalScreens;
 
 
 

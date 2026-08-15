@@ -63,7 +63,7 @@ public class TheaterService {
         theaterDto.setName(theater.getName());
         theaterDto.setAddress(theater.getAddress());
         theaterDto.setCity(theater.getCity());
-        theaterDto.setTotalScreens(theater.getTotalScreen());
+        theaterDto.setTotalScreens(theater.getTotalScreens());
 
         return theaterDto;
     }
@@ -74,7 +74,7 @@ public class TheaterService {
         theater.setName(theaterDto.getName());
         theater.setAddress(theaterDto.getAddress());
         theater.setCity(theaterDto.getCity());
-        theater.setTotalScreen(theaterDto.getTotalScreens());
+        theater.setTotalScreens(theaterDto.getTotalScreens());
 
         return theater;
     }

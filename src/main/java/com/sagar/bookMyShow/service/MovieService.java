@@ -71,7 +71,7 @@ public class MovieService
         Movie movie=movieRepository.findById(id)
                 .orElseThrow(()->new ResourceNotFoundException("Movie not Found ith id "+ id));
 
-        movie.setTitel(movieDto.getTitle());
+        movie.setTitle(movieDto.getTitle());
         movie.setDescription(movieDto.getDescription());
         movie.setLanguage(movieDto.getLanguage());
         movie.setGenre(movieDto.getGenre());
@@ -102,7 +102,7 @@ public class MovieService
     private Movie mapToEntity(MovieDto movieDto)
     {
         Movie movie=new Movie();
-        movie.setTitel(movieDto.getTitle());
+        movie.setTitle(movieDto.getTitle());
         movie.setDescription(movieDto.getDescription());
         movie.setLanguage(movieDto.getLanguage());
         movie.setGenre(movieDto.getGenre());
@@ -118,7 +118,7 @@ public class MovieService
     {
         MovieDto movieDto=new MovieDto();
         movieDto.setId(movie.getId());
-        movieDto.setTitle(movie.getTitel());
+        movieDto.setTitle(movie.getTitle());
         movieDto.setDescription(movie.getDescription());
         movieDto.setLanguage(movie.getLanguage());
         movieDto.setGenre(movie.getGenre());

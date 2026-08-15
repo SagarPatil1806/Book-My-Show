@@ -40,7 +40,7 @@ public class Booking
 
 
     @Column(nullable = false)
-    private Double totalAmoount;
+    private Double totalAmount;
 
 
     @OneToMany(mappedBy = "booking", cascade = CascadeType.ALL)

@@ -77,7 +77,7 @@ public class BookingService
         booking.setShow(show);
         booking.setBookingTime(LocalDateTime.now());
         booking.setStatus("CONFIRMED");
-        booking.setTotalAmoount(totalAmount);
+        booking.setTotalAmount(totalAmount);
         booking.setPayment(payment);
 
         Booking saveBooking=bookingRepository.save(booking);
@@ -173,7 +173,7 @@ public class BookingService
         bookingDto.setBookingNumber(booking.getBookingNumber());
         bookingDto.setBookingTime(booking.getBookingTime());
         bookingDto.setStatus(booking.getStatus());
-        bookingDto.setTotalAmount(booking.getTotalAmoount());
+        bookingDto.setTotalAmount(booking.getTotalAmount());
 
         //user
 
@@ -192,7 +192,7 @@ public class BookingService
 
         MovieDto movieDto=new MovieDto();
         movieDto.setId(booking.getShow().getMovie().getId());
-        movieDto.setTitle(booking.getShow().getMovie().getTitel());
+        movieDto.setTitle(booking.getShow().getMovie().getTitle());
         movieDto.setDescription(booking.getShow().getMovie().getDescription());
         movieDto.setLanguage(booking.getShow().getMovie().getLanguage());
         movieDto.setGenre(booking.getShow().getMovie().getGenre());
